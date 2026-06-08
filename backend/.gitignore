@@ -1,0 +1,15 @@
+# Dependencies (Inhe upload nahi karna hai)
+node_modules/
+
+# Environment variables (Isme passwords/secrets hote hain)
+.env
+.env.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# IDE / Code Editor files
+.vscode/
+.idea/
